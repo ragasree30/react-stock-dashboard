@@ -20,7 +20,11 @@ Displays stock symbols, current prices, and percentage changes in a responsive t
 git clone https://github.com/ragasree30/react-stock-dashboard.git
 cd stock-dashboard
 npm install
+npm run build
+npm audit fix --force
+npm install -D @vitejs/plugin-react-swc
+npm install -D tailwindcss postcss autoprefixer
 npm run dev
 
-Open http://localhost:5173 
+Open http://localhost:5174/
 in your browser.
